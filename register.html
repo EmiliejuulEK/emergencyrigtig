@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/form.css" />
+    <link rel="stylesheet" href="css/infographic.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <img src="imgs/logo.svg" alt="Mit logo" width="150" />
+          <a href="index.html"> FORSIDE </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+        <h1 class="Darkmodeh1">Dark mode</h1>
+    </article>
+    <button id="theme-btn">Toggle Theme</button>
+    </header>
+
+    <main>
+      <section class="indberetsection">
+
+      <h1 class="indberet">INDBERET</h1>
+      <section id="form-section">
+        <article id="form-info">
+          <h2>Udfyld herunder for hjælp</h2>
+          <p>Vi vender tilbage hurtigst muligt</p>
+        </article>
+        <form id="webform">
+          <label for="navn">
+            <input type="text" id="navn" />
+            Navn
+          </label>
+          <label for="tel">
+            <input type="tel" id="tel" pattern="()" />
+            Telefon nummer
+          </label>
+          <label for="adresse">
+            <input type="text" id="adresse" />
+            Adresse
+          </label>
+          <label for="dato">
+            <input type="date" id="tel" dato="()" />
+            Date
+          </label>
+
+        <fieldset>
+          <legend>Hvad er du låst ude fra?</legend>
+          <label for="hus">
+          <input type="checkbox" id="hus" name="hus" value="hus"/>
+          Hus
+         </label>
+         <label for="lejlighed">
+          <input type="checkbox" id="lejlighed" name="lejlighed" value="lejlighed"/>
+          Lejlighed
+         </label>
+         </fieldset>
+
+
+         <label for="comment">Har du en kommentar?</label>
+         <textarea name="comment" id="comment"></textarea>
+
+        
+      </section>
+     
+      <section>
+      <button> Indsend data</button>
+      </section>
+      </section>
+
+      <section id="form-summary">
+        <h2></h2>
+        <article>
+          <p class="placeholder"></p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/burger.js">
+      function updateResult(){
+        console.log("update result");
+        const newValue = document.querySelector("#slider"). valueAsNumber;
+         document.querySelector(slider-value).value = newValue
+      }
+     document.querySelector("#slider").addEventListener("input", updateResult);
+
+
+    </script>
+    <script src="js/main.js"></script>
+     <script src="js/burger.js"></script>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+:root {
+  color-scheme: light;
+  /* --color-brand: light-dark(#5000ca, #e0d3ff);
+    --background-primary: light-dark(#eee, #1b1b1b);
+
+    background: var(--background-primary);
+    color: var(--color-brand); */
+
+  /* Colours */
+  --color-bg: light-dark(#faf0e6, #000000); /* page background /*
+
+  /* Header */
+  --color-head-bg: light-dark(#faf0e6, #000000);
+
+  /* Logotype */
+  --color-logotype-bg: light-dark(#faf0e6, #000000);
+  --color-text-logotype: light-dark(#ffffff, #ffffff);
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: light-dark(#faf0e6, #000000);
+  /* Links */
+  --color-link-bg: light-dark(#654321, #5f461a);
+  --color-link-hover: #fff; /* used */
+  --color-link-active: #654321; /* used */
+  --border-radius-links: 1px;
+
+  /* Headlines og rubrik */
+  --font-h1-size: 1rem;
+  --font-sub1-size: 1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+  --color-headline-bg: light-dark(#e7a1b0, #b67684);
+  --color-headline-text-page: #591d35;
+
+  /* Tekst */
+  --color-text: #fcfbfb;
+  --color-text-inverted: #fff;
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: light-dark(#e7a1b0, #b67684);
+  --color-cta-card-bg: #654321;
+  /* news-cards */
+  --color-news-bg: light-dark(#e7a1b0, #b67684);
+  --color-news-bg-inverted: light-dark(#e7a1b0, #b67684);
+  --color-cta-newscard-bg: #591d35;
+  --color-cta-newscard-bg-inverted: #591d35;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: light-dark(#fcfcfc, #b67684);
+  --color-infobox-1-bg: light-dark(#fcfcfc, #b67684);
+  --color-infobox-2-bg: light-dark(#fcfcfc, #b67684);
+
+  .info-subheadline {
+    color: #591d35;
+  }
+
+  .info-box {
+    color: #591d35;
+  }
+
+  .hardumistet {
+    color: #654321;
+  }
+
+  .dinemuligheder {
+    color: #654321;
+  }
+
+  .indberetsection {
+    color: #654321;
+  }
+
+  .indberet {
+    color: #654321;
+  }
+
+  .foldudsection {
+    color: #591d35;
+  }
+
+  .news_img {
+    max-width: 100%;
+  }
+
+  .popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .popup-content {
+    background: #f7f7fb;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+    text-align: center;
+    color: #2c2f5b;
+  }
+
+  .popup button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #6c63a8;
+    color: white;
+    cursor: pointer;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .buttons-wrapper button {
+    color: white;
+    background-color: #591d35;
+  }
+
+  .sub {
+    color: #591d35;
+  }
+
+  .popup-content {
+    color: #654321;
+  }
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+.Darkmodeh1 {
+  color: #e7a1b0;
+}

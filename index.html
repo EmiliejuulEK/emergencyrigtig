@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+  <body id="frontpage">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"></a>
+          <img src="imgs/ISlogo.svg .svg" alt="Logo">
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+
+      <article>
+      <h1 class="Darkmodeh1">Dark mode</h1>
+    </article>
+    <button id="theme-btn">Toggle Theme</button>
+
+    </header>
+<section id="main-disclamer">
+  <div id="main-disclamer-content">
+    
+    <div class="dore-img">
+      <img src="imgs/introimg.svg" alt="intro_img" />
+    </div>
+
+    <div class="text-content">
+      <h2></h2>
+      <p></p>
+    </div>
+
+  </div>
+</section>
+          <h1></h1>
+          <p class="sub">Få et hurtigt overblik over dine muligheder</p>
+          </div>
+      </div>
+    </section>
+    <main>
+      <section id="daily">
+        <article class="daily_card">
+          <img src="imgs/happyhome.svg" alt="happyhome" />
+          <div class="daily_text">
+            <h2>Låst ude?</h2>
+            <p>Få hurtigt overblik over dine muligheder og hvad du skal gøre nu</p>
+            <a href="instruction.html" class="cta_btn">Få hjælp nu!</a>
+          </div>
+        </article>
+        <article class="daily_card">
+          <img src="imgs/krydsaf.svg" alt="krydsaf" />
+          <div class="daily_text">
+            <h2>Indberet</h2>
+            <p>Udfyld formular for hurtig hjælp</p>
+            <a href="register.html" class="cta_btn">Gå til formular</a>
+          </div>
+        </article>
+      </section>
+      <section id="breaking">
+        <article class="news_card">
+          <h3>Tids-perspektiv</h3>
+          <p>Det tager i gennemsnit 30 til 60 minutter for en låsesmed, at nå frem i dagstimerne.</p>
+          <section>
+          <img src="imgs/døre.svg" alt="døre_img" />
+          </section>
+          <button onclick ="openPopup()">Åben popup</button>
+
+   <div id="popup" class="popup hidden">
+  <div class="popup-content">
+    <p><strong>Vidste du?</strong><br>
+    Mange låsesmede bestræber sig på at være fremme inden for 25-30 minutter ved akutte opkald, uanset tidspunktet. Du kan faktisk forvente en hurtigere fremkomst om natten, men en dyrere service.</p>
+    <button onclick="closePopup()">Luk</button>
+  </div>
+</div>
+
+            <h2>Vidste du?</h2>
+            <p>De fleste bliver låst ude, fordi deres dør låser automatisk når den lukkes.</p>
+          </div>
+          <a class="cta_btn" href="">Klik her for mere info</a>
+        </article>
+
+        <article class="news_card">
+          <h3></h3>
+          <p></p>
+          <img src="imgs/døre.svg" alt="døre_img" />
+        
+        </article>
+      </section>
+
+      <section class="foldudsection">
+        <h2>TIPS: Undgå at blive låst ude</h2>
+        <details open name="accordion">
+          <summary>Fold mig ud</summary>
+          <div class="content">
+            <p>Hav en fast nøgle-rutine: Tjek altid om du har nøgler, før du går ud ad døren. Gentag dette altid, så det bliver en vane.</p>
+          </div>
+        </details>
+
+        <details name="accordion">
+          <summary>Fold mig ud</summary>
+          <div class="content">
+            <p>Hav en backup-plan: Sørg for en ekstra nøgle hos en anden. Så har du altid en løsning, hvis uheldet er ude.</p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/burger.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+function openPopup() {
+  document.getElementById("popup").classList.remove("hidden");
+}
+
+function closePopup() {
+  document.getElementById("popup").classList.add("hidden");
+}
+</script>
+  </body>
+</html>
